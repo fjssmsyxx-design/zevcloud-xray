@@ -1,0 +1,1 @@
+{"description":"VLESS+WS front layer for ZevCloud (Node.js + Xray)","engines":{"node":">=18"},"main":"server.js","name":"zevcloud-xray","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
